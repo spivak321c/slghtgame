@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #FCFBF8;
+    color: #2B2A4C;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-display {
+  font-family: 'Baloo 2', cursive, sans-serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+/* Custom Tactile Card & Button Shadow Tokens */
+.shadow-tactile {
+  box-shadow: 0 4px 0 0 #E7DCCB, 0 8px 20px -4px rgba(43, 42, 76, 0.08);
+}
+
+.shadow-tactile-sm {
+  box-shadow: 0 2px 0 0 #E7DCCB;
+}
+
+.shadow-tactile-primary {
+  box-shadow: 0 4px 0 0 #1D1C33;
+}
+
+.shadow-tactile-amber {
+  box-shadow: 0 4px 0 0 #D99516;
+}
+
+.shadow-tactile-purple {
+  box-shadow: 0 4px 0 0 #5E3EE2;
+}
+
+/* Vault tile notch shape helper */
+.vault-notch {
+  clip-path: polygon(0% 0%, 88% 0%, 100% 12%, 100% 100%, 0% 100%);
+}
+
+/* Scrollbar hide helper for mobile tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom animations */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.animate-shake {
+  animation: shake 0.3s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes tile-flip {
+  0% { transform: rotateX(0deg); }
+  50% { transform: rotateX(90deg); }
+  100% { transform: rotateX(0deg); }
+}
+
+.animate-flip {
+  animation: tile-flip 0.4s ease-in-out;
+}
+
+@keyframes pop-scale {
+  0% { transform: scale(0.8); opacity: 0; }
+  70% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-pop-scale {
+  animation: pop-scale 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+

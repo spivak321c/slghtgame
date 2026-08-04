@@ -1,0 +1,6 @@
+{
+  "name": "Slotword",
+  "description": "A gamified, transparent 1v1 skill word puzzle with on-chain verifiability, daily challenges, practice rounds, duels, and achievement badges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
